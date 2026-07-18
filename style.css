@@ -1,0 +1,87 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #614385, #516395);
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+h1 { color: #4a3a70; margin-bottom: 10px; }
+
+.part { display: none; }
+
+#tries {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.word {
+  font-size: 30px;
+  letter-spacing: 8px;
+  font-weight: bold;
+  color: #333;
+  margin: 16px 0;
+  font-family: 'Consolas', monospace;
+}
+
+.keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.key-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 6px;
+  background: #f1f0f7;
+  color: #4a3a70;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.key-btn:hover:not(:disabled) { background: #e0dcf5; }
+
+.key-btn.correct { background: #38ef7d; color: #fff; }
+.key-btn.wrong { background: #e74c3c; color: #fff; }
+.key-btn:disabled { cursor: default; opacity: 0.7; }
+
+.message {
+  min-height: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.message.win { color: #27ae60; }
+.message.lose { color: #e74c3c; }
+
+#restart {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4a3a70;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+#restart:hover { filter: brightness(1.2); }
